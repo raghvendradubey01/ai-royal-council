@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0d0b12">
+<meta name="description" content="Four AI advisors debate royal decisions and deliver a reasoned verdict to the throne.">
+<title>AI Royal Council — The Throne Awaits</title>
+<style>
+:root{--bg:#0d0b12;--panel:#17131d;--panel2:#211a27;--gold:#d8b56d;--gold2:#f1d99b;--muted:#a99eae;--line:#3a2d3d;--text:#f6f0e7;--red:#b85c59;--green:#7eaa86}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#38253b 0,transparent 48%),var(--bg);color:var(--text);font:15px/1.6 Georgia,serif}button,textarea,input{font:inherit}.wrap{max-width:1120px;margin:auto;padding:28px 22px 60px}.top{text-align:center;padding:18px 0 30px}.eyebrow{color:var(--gold);letter-spacing:.28em;text-transform:uppercase;font:11px Arial,sans-serif}.sigil{font-size:38px;color:var(--gold);margin:8px}.top h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:6px 0;color:var(--gold2);font-weight:500}.top p{color:var(--muted);margin:10px auto;max-width:600px}.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:22px auto;max-width:700px}.section-title{font-size:20px;color:var(--gold2);margin:26px 0 12px}.council{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.advisor,.panel{background:linear-gradient(145deg,#1d1723,#131018);border:1px solid var(--line);border-radius:12px;padding:17px}.advisor .icon{font-size:26px}.advisor h3{margin:5px 0;color:var(--gold2);font-size:18px}.advisor p{margin:0;color:var(--muted);font:13px/1.5 Arial,sans-serif}.tag{display:inline-block;margin-top:12px;border:1px solid #594532;border-radius:20px;padding:3px 9px;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}.panel{margin-top:18px;padding:22px}.panel label{display:block;color:var(--gold2);margin:10px 0 7px}.panel textarea,.panel input{width:100%;background:#0f0c13;border:1px solid #49384a;border-radius:8px;color:var(--text);padding:13px;outline:none}.panel textarea:focus,.panel input:focus{border-color:var(--gold)}textarea{min-height:112px;resize:vertical}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#c9a45c,#8e6935);color:#171019;padding:11px 20px;border-radius:7px;cursor:pointer;font-weight:bold}.btn:disabled{opacity:.5;cursor:wait}.btn.secondary{background:transparent;color:var(--gold)}.hint{color:var(--muted);font:12px Arial,sans-serif}.result{display:none}.result.show{display:block}.status{color:var(--gold);font:12px Arial,sans-serif;letter-spacing:.1em}.debate{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}.voice{background:#100d14;border:1px solid var(--line);border-radius:9px;padding:14px}.voice h4{color:var(--gold);margin:0 0 6px}.voice p{margin:0;color:#ddd2df;white-space:pre-wrap;font-size:14px}.conflict{margin-top:14px;border-left:3px solid var(--red);background:#24171b;padding:14px;border-radius:4px}.verdict{margin-top:14px;border:1px solid #79613c;background:linear-gradient(135deg,#251e19,#17131b);padding:18px;border-radius:10px}.verdict h3{color:var(--gold2);margin:0 0 8px}.verdict p{white-space:pre-wrap;margin:6px 0}.decision{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.decision button{background:#211a27;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:6px;cursor:pointer}.decision button:hover{border-color:var(--gold)}.foot{text-align:center;color:#766d7b;font:11px Arial,sans-serif;margin-top:30px}.error{color:#ffaaa4;font:13px Arial,sans-serif;margin-top:10px}
+@media(max-width:760px){.council{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.council,.debate{grid-template-columns:1fr}.wrap{padding:18px 14px 40px}.panel{padding:16px}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="eyebrow">A realm is shaped by its choices</div><div class="sigil">♛</div><h1>AI ROYAL COUNCIL</h1><p>Four advisors. Four perspectives. One decision that could change the kingdom.</p><div class="rule"></div><div class="eyebrow">The throne awaits your command</div></header>
+<h2 class="section-title">The Royal Council</h2>
+<section class="council">
+<article class="advisor"><div class="icon">♟</div><h3>Strategist</h3><p>Sees beyond the horizon. Weighs alliances, opportunity and long-term consequences.</p><span class="tag">Long game</span></article>
+<article class="advisor"><div class="icon">⚔</div><h3>Warlord</h3><p>Measures threats, defenses and the cost of leaving the kingdom exposed.</p><span class="tag">Security</span></article>
+<article class="advisor"><div class="icon">◈</div><h3>Treasurer</h3><p>Counts the cost. Protects the treasury, resources and stability of the realm.</p><span class="tag">Resources</span></article>
+<article class="advisor"><div class="icon">☾</div><h3>Shadow</h3><p>Questions what is left unsaid. Searches for hidden motives and political traps.</p><span class="tag">Hidden motives</span></article>
+</section>
+<section class="panel"><h2 class="section-title" style="margin-top:0">Present your dilemma</h2>
+<label for="dilemma">What decision must the crown make?</label><textarea id="dilemma" placeholder="A neighboring kingdom offers peace, but our spies report that its army is quietly mobilizing. Should we trust the treaty?">A neighboring kingdom offers peace, but our spies report that its army is quietly mobilizing. Should we trust the treaty?</textarea>
+<label for="context">Additional context (optional)</label><input id="context" placeholder="e.g. Our army is recovering; winter begins in two months.">
+<label for="apiKey">Gemini API key (optional — enables live AI deliberation)</label><input id="apiKey" type="password" autocomplete="off" placeholder="Paste a Gemini API key for live analysis">
+<p class="hint">Without a key, the council runs a clearly labelled sample simulation. Your key stays in this browser session and is not saved by this page.</p>
+<div class="row" style="margin-top:16px"><button class="btn" id="convene">Convene the Council</button><span class="hint" id="mode">Sample mode ready</span></div><div class="error" id="error"></div>
+</section>
+<section class="panel result" id="result"><div class="status" id="status">COUNCIL SESSION COMPLETE</div><h2 class="section-title">Voices in the chamber</h2><div class="debate" id="voices"></div><div class="conflict"><strong style="color:#e39a91">⚖ COUNCIL CONFLICT</strong><p id="conflict" style="margin:5px 0 0"></p></div><div class="verdict"><h3>♛ The Royal Verdict</h3><p id="recommendation"></p><p id="reasoning"></p><p id="caution" class="hint"></p><div class="decision"><button data-choice="Accepted">Accept verdict</button><button data-choice="Rejected">Reject verdict</button><button data-choice="Overridden">Override with my own decision</button></div><p id="choice" class="hint"></p></div></section>
+<footer class="foot">AI ROYAL COUNCIL · A strategy experiment in competing perspectives · Human judgment remains final</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const roles=["Strategist","Warlord","Treasurer","Shadow"];
+const sample=(d,c)=>({advisors:[
+{role:"Strategist",position:"Do not reject diplomacy outright. Use the offer to buy time, gather intelligence and test whether the neighboring kingdom will accept verifiable confidence-building steps.",reasoning:"A treaty can create strategic breathing room, but only if it is backed by observable commitments."},
+{role:"Warlord",position:"Treat the mobilization report as a credible warning. Raise readiness, reinforce vulnerable borders and prepare a defensive response without making the first strike.",reasoning:"Readiness reduces the risk of surprise. Avoid escalation that could unite neutral powers against us."},
+{role:"Treasurer",position:"A full mobilization would drain the treasury and disrupt trade. Fund targeted defensive preparations and preserve reserves while seeking independent confirmation.",reasoning:"A measured posture protects the kingdom's capacity to respond over a longer crisis."},
+{role:"Shadow",position:"The timing may be deliberate: the peace offer could conceal a plan to divide the court or identify our weaknesses. Verify the source of the intelligence and watch for inconsistent diplomatic signals.",reasoning:"Neither the offer nor the spy report should be accepted uncritically. Seek corroboration through independent channels."}],
+conflict:"The Strategist favors using diplomacy to gain time, while the Warlord warns against trusting the offer. The Treasurer opposes an expensive escalation; the Shadow questions both the offer and the intelligence behind it.",
+recommendation:"Accept talks, but do not trust the treaty yet. Maintain defensive readiness and make any agreement conditional on verifiable steps.",
+reasoning:"This approach preserves diplomatic options while reducing exposure to a possible deception. Seek independent intelligence, protect critical positions and set clear consequences for violations.",
+caution:"Sample simulation — connect a Gemini API key for a live AI-generated council session."});
+async function deliberate(d,c,key){
+ const prompt=`You are coordinating a fictional royal council. Analyze the ruler's dilemma and return ONLY valid JSON with keys advisors (array of exactly four objects with role, position, reasoning), conflict, recommendation, reasoning, caution. The four roles must be exactly Strategist, Warlord, Treasurer, Shadow. Each advisor must have a distinct perspective and may disagree. Explain uncertainty; do not present speculation as fact. Keep each field concise and useful. DILEMMA: ${d}\nCONTEXT: ${c||"None supplied"}`;
+ const res=await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key="+encodeURIComponent(key),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{responseMimeType:"application/json",temperature:0.8}})});
+ if(!res.ok)throw new Error("Gemini request failed ("+res.status+"). Check the API key and try again.");
+ const data=await res.json();const raw=data.candidates?.[0]?.content?.parts?.[0]?.text;if(!raw)throw new Error("The AI returned an empty response. Please try again.");return JSON.parse(raw);
+}
+function render(data,live){
+ $("voices").innerHTML="";
+ for(const role of roles){const a=data.advisors.find(x=>x.role===role);const div=document.createElement("article");div.className="voice";const h=document.createElement("h4");h.textContent=a?.role||role;const p=document.createElement("p");p.textContent=(a?.position||"No position supplied.")+"\n\n"+(a?.reasoning||"");div.append(h,p);$("voices").append(div)}
+ $("conflict").textContent=data.conflict||"The council has not identified a clear disagreement.";
+ $("recommendation").textContent=data.recommendation||"No recommendation returned.";
+ $("reasoning").textContent=data.reasoning||"";
+ $("caution").textContent=(data.caution||"")+(live?" · Live Gemini response":"");
+ $("choice").textContent="Your decision has not yet been recorded.";
+ $("result").classList.add("show");$("status").textContent=live?"LIVE COUNCIL SESSION · GEMINI 2.5 FLASH":"SAMPLE COUNCIL SESSION";
+}
+$("convene").addEventListener("click",async()=>{
+ const d=$("dilemma").value.trim();if(!d){$("error").textContent="Please enter a dilemma before convening the council.";return}
+ const key=$("apiKey").value.trim();$("error").textContent="";$("convene").disabled=true;$("convene").textContent="Council deliberating…";$("mode").textContent=key?"Connecting to Gemini…":"Running sample simulation…";
+ try{const data=key?await deliberate(d,$("context").value.trim(),key):sample(d,$("context").value.trim());render(data,!!key);$("mode").textContent=key?"Live AI session complete":"Sample mode complete";$("result").scrollIntoView({behavior:"smooth",block:"start"})}
+ catch(e){$("error").textContent=e.message+" Showing sample simulation instead.";render(sample(d,$("context").value.trim()),false);$("mode").textContent="Sample mode (fallback)"}
+ finally{$("convene").disabled=false;$("convene").textContent="Convene the Council"}
+});
+document.querySelectorAll("[data-choice]").forEach(b=>b.addEventListener("click",()=>{$("choice").textContent="Royal decision recorded: "+b.dataset.choice+". The final authority remains with the ruler."}));
+</script></body></html>
